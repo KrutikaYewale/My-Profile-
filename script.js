@@ -702,22 +702,52 @@
   }
 
   /* ======================================================
-     Contact form (opens the visitor's email app)
+     Contact form
+     Sends messages to Krutika's inbox through Web3Forms (no server needed).
+     1) Get a free access key at https://web3forms.com (enter your email).
+     2) Paste it into WEB3FORMS_KEY below.
+     Until a key is set, the form falls back to opening the visitor's email app.
      ====================================================== */
+  const WEB3FORMS_KEY = '';
+  const CONTACT_EMAIL = 'krutikakishoryewale@gmail.com';
+
   function initForm() {
     const f = $('#contactForm'), note = $('#formNote');
     if (!f) return;
-    f.addEventListener('submit', e => {
+    const btn = $('button[type=submit]', f), btnLabel = $('span', btn);
+    const say = (msg, err) => { note.textContent = msg; note.className = 'form-note' + (err ? ' err' : ''); };
+    f.addEventListener('submit', async e => {
       e.preventDefault();
       const name = f.name.value.trim(), mail = f.email.value.trim(), msg = f.message.value.trim();
-      note.className = 'form-note';
-      if (!name || !msg || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) {
-        note.textContent = 'Please add your name, a valid email and a message.'; note.classList.add('err'); return;
+      if (f.botcheck && f.botcheck.checked) return; // honeypot: bots tick the hidden box
+      if (!name || !msg || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) return say('Please add your name, a valid email and a message.', true);
+
+      if (!WEB3FORMS_KEY) { // fallback: visitor's email app
+        say('Opening your email app with the message ready to send…');
+        location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Portfolio message from ' + name)}&body=${encodeURIComponent(msg + '\n\n— ' + name + ' (' + mail + ')')}`;
+        return;
       }
-      const subject = encodeURIComponent(`Portfolio message from ${name}`);
-      const text = encodeURIComponent(`${msg}\n\n— ${name} (${mail})`);
-      note.textContent = 'Opening your email app with the message ready to send…';
-      location.href = `mailto:krutikakishoryewale@gmail.com?subject=${subject}&body=${text}`;
+      btn.disabled = true; btnLabel.textContent = 'Sending…'; say('');
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            access_key: WEB3FORMS_KEY,
+            subject: `Portfolio message from ${name}`,
+            from_name: 'Portfolio contact form',
+            name, email: mail, message: msg
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.success) throw new Error(data.message || res.status);
+        f.reset();
+        say('Thank you! Your message has been sent. Krutika will reply soon.');
+      } catch (err) {
+        say(`Couldn’t send that just now. Please email ${CONTACT_EMAIL} directly.`, true);
+      } finally {
+        btn.disabled = false; btnLabel.textContent = 'Send message';
+      }
     });
   }
 

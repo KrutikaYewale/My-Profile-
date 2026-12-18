@@ -459,3 +459,6 @@ button{cursor:pointer}
   .marquee-track{animation:none}
   .js .reveal,.js .split-words,.js .split-lines{opacity:1;transform:none;visibility:visible}
 }
+
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
+.btn[disabled]{opacity:.6;pointer-events:none}
