@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krutika Yewale | Full Stack Developer &amp; UI/UX Designer</title>
+<meta name="description" content="Portfolio of Krutika Kishor Yewale, a Computer Engineering student from Nagpur building full stack web apps, IoT safety systems and thoughtful UI/UX. Hackathon participant, AI enthusiast.">
+<meta name="author" content="Krutika Kishor Yewale">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Krutika Yewale | Full Stack Developer &amp; UI/UX Designer">
+<meta property="og:description" content="Computer Engineering student crafting full stack products, IoT safety systems and interfaces with intent.">
+<meta property="og:image" content="assets/avatar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Krutika Kishor Yewale","jobTitle":"Computer Engineering Student and Full Stack Developer","address":{"@type":"PostalAddress","addressLocality":"Nagpur","addressRegion":"Maharashtra","addressCountry":"IN"},"email":"mailto:krutikakishoryewale@gmail.com","sameAs":["https://github.com/KrutikaYewale","https://www.linkedin.com/in/krutika-yewale-130abb400"],"alumniOf":"Suryodaya College of Engineering and Technology"}
+</script>
+</head>
+<body class="is-loading">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Page transition curtain -->
+<div class="curtain" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+
+<!-- 1. Cinematic loader -->
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="loader-rays" aria-hidden="true"></div>
+  <div class="loader-inner">
+    <div class="loader-mark" aria-hidden="true"><span>K</span></div>
+    <div class="loader-name"><span>Krutika</span> <span>Yewale</span></div>
+    <div class="loader-bar"><i></i></div>
+    <div class="loader-count"><b id="loaderNum">0</b><em>%</em></div>
+    <p class="loader-line">Compiling a story</p>
+  </div>
+</div>
+
+<!-- Background system -->
+<div class="bg" aria-hidden="true">
+  <div class="bg-mesh"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-blob b1"></div><div class="bg-blob b2"></div><div class="bg-blob b3"></div>
+  <div class="bg-rays"><i></i><i></i><i></i><i></i></div>
+  <canvas id="particles"></canvas>
+  <div class="bg-noise"></div>
+</div>
+<div class="spotlight" id="spotlight" aria-hidden="true"></div>
+<div class="cursor" id="cursor" aria-hidden="true"><i></i><span id="cursorLabel"></span></div>
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<header class="nav" id="nav">
+  <a class="brand magnetic" href="#top" data-transition aria-label="Krutika Yewale, home"><span>K</span><b>Yewale</b></a>
+  <nav aria-label="Primary">
+    <ul class="nav-links">
+      <li><a href="#about" data-transition>About</a></li>
+      <li><a href="#journey" data-transition>Journey</a></li>
+      <li><a href="#skills" data-transition>Skills</a></li>
+      <li><a href="#projects" data-transition>Work</a></li>
+      <li><a href="#github" data-transition>GitHub</a></li>
+      <li><a href="#contact" data-transition>Contact</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn-solid btn-sm magnetic" href="#contact" data-ripple data-transition><span>Let’s talk</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+<div class="menu" id="menu" hidden>
+  <ul>
+    <li><a href="#about" data-transition>About</a></li>
+    <li><a href="#journey" data-transition>Journey</a></li>
+    <li><a href="#skills" data-transition>Skills</a></li>
+    <li><a href="#projects" data-transition>Projects</a></li>
+    <li><a href="#experience" data-transition>Experience</a></li>
+    <li><a href="#achievements" data-transition>Achievements</a></li>
+    <li><a href="#github" data-transition>GitHub</a></li>
+    <li><a href="#contact" data-transition>Contact</a></li>
+  </ul>
+</div>
+
+<main id="main">
+
+<!-- 2. Hero -->
+<section class="hero" id="top" aria-labelledby="heroTitle">
+  <div class="hero-copy">
+    <p class="eyebrow hero-eyebrow"><span class="dot"></span> Nagpur, India · Open to opportunities</p>
+    <h1 id="heroTitle" class="hero-title">
+      <span class="line"><span class="word">Krutika</span></span>
+      <span class="line"><span class="word outline">Yewale</span></span>
+    </h1>
+    <p class="hero-type" aria-live="off"><span class="type-prefix">I’m a </span><span id="typed" class="typed"></span><span class="caret" aria-hidden="true"></span></p>
+    <p class="hero-sub">Computer Engineering student turning real problems, from hospital records to kitchen fires, into products that are useful, fast and quietly beautiful.</p>
+    <div class="hero-cta">
+      <a class="btn btn-solid magnetic" href="#projects" data-ripple data-transition><span>View my work</span><i aria-hidden="true">↓</i></a>
+      <a class="btn btn-ghost magnetic" href="#contact" data-ripple data-transition><span>Get in touch</span><i aria-hidden="true">→</i></a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="avatar-wrap" id="avatarWrap">
+      <div class="avatar-halo" aria-hidden="true"></div>
+      <div class="avatar-ring r1" aria-hidden="true"></div>
+      <div class="avatar-ring r2" aria-hidden="true"></div>
+      <picture>
+        <source srcset="assets/avatar.webp" type="image/webp">
+        <img class="avatar" src="assets/avatar.jpg" width="900" height="900" alt="Illustrated avatar of Krutika: smiling, with glasses and long wavy hair, arms crossed beside a laptop covered in developer stickers" fetchpriority="high" decoding="async">
+      </picture>
+      <span class="float-chip c1">&lt;/&gt; Full Stack</span>
+      <span class="float-chip c2">✦ UI/UX</span>
+      <span class="float-chip c3">⚡ Hackathons</span>
+      <span class="float-chip c4">AI</span>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><i></i><span>Scroll</span></div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>React.js</span><span>Python</span><span>Java</span><span>C++</span><span>MERN</span><span>Neo4j</span><span>PostgreSQL</span><span>Arduino</span><span>UI/UX</span><span>Generative AI</span>
+    <span>React.js</span><span>Python</span><span>Java</span><span>C++</span><span>MERN</span><span>Neo4j</span><span>PostgreSQL</span><span>Arduino</span><span>UI/UX</span><span>Generative AI</span>
+  </div>
+</div>
+
+<!-- 3. About -->
+<section class="section about" id="about" aria-labelledby="aboutTitle">
+  <div class="wrap about-grid">
+    <div class="about-label">
+      <p class="eyebrow"><span class="num">01</span> About</p>
+      <div class="about-portrait tilt reveal" data-tilt>
+        <picture><source srcset="assets/avatar.webp" type="image/webp"><img src="assets/avatar.jpg" width="900" height="900" loading="lazy" decoding="async" alt="Illustrated portrait of Krutika"></picture>
+        <div class="portrait-reveal" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="about-copy">
+      <h2 id="aboutTitle" class="h2 split-words">I build things that make ordinary life a little safer, simpler and smarter.</h2>
+      <p class="lead reveal">I’m <strong>Krutika Kishor Yewale</strong>, a B.Tech Computer Engineering student at Suryodaya College of Engineering and Technology, Nagpur, holding a <strong>9.35 CGPA</strong> across my first two semesters.</p>
+      <p class="reveal">My work lives where code meets consequence: healthcare record systems, a Smart India Hackathon document assistant, and embedded safety systems for kitchens and factories. I’m comfortable across the stack, from the MERN ecosystem and Python services to Arduino circuits, and I design the interface too, thanks to a UI/UX internship.</p>
+      <p class="reveal">I learn fastest in teams and under deadlines, which is why hackathons are my favourite classroom. I also speak <em>English, Hindi and Marathi</em>, which helps when the people I’m building for don’t all speak the same language.</p>
+      <ul class="about-stats" aria-label="Quick facts">
+        <li><b class="count" data-to="9.35" data-dec="2">0</b><span>CGPA</span></li>
+        <li><b class="count" data-to="5">0</b><span>Projects</span></li>
+        <li><b class="count" data-to="3">0</b><span>Internships</span></li>
+        <li><b class="count" data-to="6">0</b><span>Hackathon &amp; ideathon events</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Journey -->
+<section class="section journey" id="journey" aria-labelledby="journeyTitle">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">02</span> Journey</p>
+    <h2 id="journeyTitle" class="h2 split-words">From school marks to shipping products.</h2>
+    <ol class="timeline" id="timeline">
+      <li class="t-item"><span class="t-when">2022 – 23</span><div class="t-card"><h3>SSC, East Point School</h3><p>Finished Class 10 with 86%, the foundation that pointed me toward engineering.</p></div></li>
+      <li class="t-item"><span class="t-when">2024 – 25</span><div class="t-card"><h3>HSC, Sarvashree Junior College</h3><p>Completed Class 12 with 68.7% while setting my sights on Computer Engineering.</p></div></li>
+      <li class="t-item"><span class="t-when">2025</span><div class="t-card"><h3>B.Tech begins</h3><p>Joined Suryodaya College of Engineering and Technology and scored SGPAs of 9.32 and 9.35 in the first two semesters.</p></div></li>
+      <li class="t-item"><span class="t-when">Traillax</span><div class="t-card"><h3>Three internships, one company</h3><p>Web Development, DSA Training and Jr. Designer, which together gave me code, problem-solving and design in one place.</p></div></li>
+      <li class="t-item"><span class="t-when">Hackathons</span><div class="t-card"><h3>Learning by competing</h3><p>Sandbox (5th place), Sankalp Bharat, two ideathons, plus volunteering at Central India Hackathon and Build-X.</p></div></li>
+      <li class="t-item"><span class="t-when">Now</span><div class="t-card"><h3>Building the next chapter</h3><p>Shipping full stack projects, exploring Generative AI, and looking for an entry-level role where I can grow fast.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 5. Skills galaxy -->
+<section class="section skills" id="skills" aria-labelledby="skillsTitle">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">03</span> Skills</p>
+    <h2 id="skillsTitle" class="h2 split-words">A galaxy of tools I orbit.</h2>
+    <p class="muted sec-sub">Hover or tap a planet. Move your mouse to bend the orbits. Click a group to light it up.</p>
+    <div class="galaxy-ui">
+      <div class="galaxy-filters" role="group" aria-label="Filter skills">
+        <button class="pill is-on" data-cat="all">All</button>
+        <button class="pill" data-cat="lang">Core CS</button>
+        <button class="pill" data-cat="web">Web &amp; Data</button>
+        <button class="pill" data-cat="hw">Hardware &amp; Tools</button>
+        <button class="pill" data-cat="design">Design &amp; AI</button>
+      </div>
+      <div class="galaxy" id="galaxyBox">
+        <canvas id="galaxy" aria-hidden="true"></canvas>
+        <div class="galaxy-card glass" id="galaxyCard" aria-live="polite"><h3>Skill Galaxy</h3><p>Pick a planet to see how I’ve used it.</p></div>
+      </div>
+      <ul class="sr-only" id="skillList">
+        <li>Programming languages: C, C++, Java</li>
+        <li>Web and data: HTML, CSS, JavaScript, MERN stack, React.js, Python, REST APIs, PostgreSQL, Neo4j</li>
+        <li>Hardware and tools: Arduino IDE, TinkerCAD, 3D Experience CATIA</li>
+        <li>Design and AI: Canva, UI/UX design, Generative AI</li>
+      </ul>
+    </div>
+    <ul class="soft" aria-label="Soft skills">
+      <li>Communication</li><li>Teamwork</li><li>Problem-solving</li><li>Time management</li><li>Adaptability</li><li>Willingness to learn</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6. Projects -->
+<section class="section projects" id="projects" aria-labelledby="projectsTitle">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">04</span> Projects</p>
+    <h2 id="projectsTitle" class="h2 split-words">Five case studies. Real problems.</h2>
+    <p class="muted sec-sub">Software for records and campuses. Hardware for homes and factories.</p>
+  </div>
+  <div class="wrap cases">
+    
+      <article class="case" id="placemint" aria-labelledby="placemint-title">
+        <div class="case-rail">
+          <span class="case-no" aria-hidden="true">01</span>
+          <span class="case-kind">Full Stack · Graph Data</span>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <h3 id="placemint-title" class="case-title split-lines">PlaceMint</h3>
+            <p class="case-tag">Training &amp; Placement Assistant</p>
+          </header>
+          <div class="case-grid">
+            <section class="case-block case-overview reveal"><h4>Overview</h4><p>PlaceMint is a training and placement assistant built to modernise college administration by connecting three parties who usually talk past each other: students, the college, and companies.</p></section>
+            <section class="case-block reveal"><h4>The Problem</h4><p>Campus placement runs on scattered spreadsheets, notices and manual follow-ups. Students miss openings, the training cell loses track of progress, and companies struggle to reach the right candidates, from emerging startups to established industries.</p></section>
+            <section class="case-block reveal"><h4>The Solution</h4><p>A single connected platform: a React.js front end talking to a Python REST API, with PostgreSQL for structured records and Neo4j to model the relationships between students, skills, colleges and companies.</p></section>
+            <section class="case-block case-stack reveal"><h4>Tech Stack</h4><ul class="chips"><li>React.js</li><li>Python</li><li>REST API</li><li>PostgreSQL</li><li>Neo4j</li></ul></section>
+          </div>
+          <div class="gallery reveal" aria-label="PlaceMint gallery">
+            <figure class="g-tile g-motif tilt" data-tilt><svg viewBox="0 0 240 160" aria-hidden="true"><g stroke="currentColor" stroke-width="1" opacity=".5"><path d="M40 40L110 80L190 36M110 80L70 130M110 80L180 124M190 36L180 124M40 40L70 130"/></g><g fill="currentColor"><circle class="pulse" cx="40" cy="40" r="7"/><circle class="pulse d1" cx="110" cy="80" r="10"/><circle class="pulse d2" cx="190" cy="36" r="7"/><circle class="pulse d3" cx="70" cy="130" r="6"/><circle class="pulse d4" cx="180" cy="124" r="8"/></g></svg><figcaption>System motif</figcaption></figure>
+            <figure class="g-tile g-flow tilt" data-tilt><div class="flow"><span class="flow-node">Student</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">React UI</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">REST API</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">PostgreSQL + Neo4j</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Company</span></div><figcaption>Data flow</figcaption></figure>
+            <figure class="g-tile g-impact tilt" data-tilt><ul><li>Connects students, college and companies in one place</li><li>Relationship-aware data model with Neo4j</li><li>Built for colleges, students and both emerging and established companies</li></ul><figcaption>Highlights</figcaption></figure>
+          </div>
+          <div class="case-foot">
+            <div class="case-future reveal"><h4>Future Scope</h4><ul><li>Graph-powered matching of student skills to company requirements</li><li>Automated eligibility checks and shortlisting</li><li>Training progress dashboards for the placement cell</li></ul></div>
+            <div class="case-links">
+              <a class="btn btn-ghost magnetic" href="https://github.com/KrutikaYewale" target="_blank" rel="noopener" data-ripple><span>GitHub</span><i aria-hidden="true">↗</i></a>
+              <a class="btn btn-solid magnetic" href="#contact" data-ripple data-transition><span>Request a demo</span><i aria-hidden="true">→</i></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="case" id="medisync" aria-labelledby="medisync-title">
+        <div class="case-rail">
+          <span class="case-no" aria-hidden="true">02</span>
+          <span class="case-kind">Full Stack · HealthTech</span>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <h3 id="medisync-title" class="case-title split-lines">MediSync</h3>
+            <p class="case-tag">HealthCare Record System</p>
+          </header>
+          <div class="case-grid">
+            <section class="case-block case-overview reveal"><h4>Overview</h4><p>MediSync is a healthcare record system focused on one stubborn gap in the sector: getting the right patient document, quickly, when it matters.</p></section>
+            <section class="case-block reveal"><h4>The Problem</h4><p>Medical documents sit in different places and formats. Retrieving a record during care is slow, and that delay costs time that clinicians and patients do not have.</p></section>
+            <section class="case-block reveal"><h4>The Solution</h4><p>A React.js interface backed by Python services and a PostgreSQL store that keeps health records organised and retrievable, so documents can be found instead of hunted for.</p></section>
+            <section class="case-block case-stack reveal"><h4>Tech Stack</h4><ul class="chips"><li>React.js</li><li>Python</li><li>PostgreSQL</li></ul></section>
+          </div>
+          <div class="gallery reveal" aria-label="MediSync gallery">
+            <figure class="g-tile g-motif tilt" data-tilt><svg viewBox="0 0 240 160" aria-hidden="true"><path class="ecg" d="M0 84H64l12-34 18 70 16-58 12 22H240" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="120" cy="84" r="3" fill="currentColor"/></svg><figcaption>System motif</figcaption></figure>
+            <figure class="g-tile g-flow tilt" data-tilt><div class="flow"><span class="flow-node">Patient record</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">React UI</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Python services</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">PostgreSQL</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Doctor</span></div><figcaption>Data flow</figcaption></figure>
+            <figure class="g-tile g-impact tilt" data-tilt><ul><li>Faster document retrieval in healthcare</li><li>Structured, queryable record storage</li><li>Built to improve the healthcare sector</li></ul><figcaption>Highlights</figcaption></figure>
+          </div>
+          <div class="case-foot">
+            <div class="case-future reveal"><h4>Future Scope</h4><ul><li>Role-based access for doctors, staff and patients</li><li>Smart search across uploaded reports</li><li>Audit trails for every record access</li></ul></div>
+            <div class="case-links">
+              <a class="btn btn-ghost magnetic" href="https://github.com/KrutikaYewale" target="_blank" rel="noopener" data-ripple><span>GitHub</span><i aria-hidden="true">↗</i></a>
+              <a class="btn btn-solid magnetic" href="#contact" data-ripple data-transition><span>Request a demo</span><i aria-hidden="true">→</i></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="case" id="cera" aria-labelledby="cera-title">
+        <div class="case-rail">
+          <span class="case-no" aria-hidden="true">03</span>
+          <span class="case-kind">Smart India Hackathon · Document Intelligence</span>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <h3 id="cera-title" class="case-title split-lines">CERA</h3>
+            <p class="case-tag">Coal Evident and Retrieval Assistant</p>
+          </header>
+          <div class="case-grid">
+            <section class="case-block case-overview reveal"><h4>Overview</h4><p>CERA, the Coal Evident and Retrieval Assistant, was built for a Smart India Hackathon problem statement about the gap in document maintenance.</p></section>
+            <section class="case-block reveal"><h4>The Problem</h4><p>Critical documents are produced constantly but maintained poorly. Without structure, finding evidence or history later becomes slow and unreliable.</p></section>
+            <section class="case-block reveal"><h4>The Solution</h4><p>CERA fills that gap with a React.js front end, Python and REST API services, PostgreSQL for records and Neo4j to connect documents to one another, so retrieval follows relationships, not just filenames.</p></section>
+            <section class="case-block case-stack reveal"><h4>Tech Stack</h4><ul class="chips"><li>React.js</li><li>Python</li><li>REST API</li><li>PostgreSQL</li><li>Neo4j</li></ul></section>
+          </div>
+          <div class="gallery reveal" aria-label="CERA gallery">
+            <figure class="g-tile g-motif tilt" data-tilt><svg viewBox="0 0 240 160" aria-hidden="true"><g stroke="currentColor" stroke-width="1" opacity=".5"><path d="M40 40L110 80L190 36M110 80L70 130M110 80L180 124M190 36L180 124M40 40L70 130"/></g><g fill="currentColor"><circle class="pulse" cx="40" cy="40" r="7"/><circle class="pulse d1" cx="110" cy="80" r="10"/><circle class="pulse d2" cx="190" cy="36" r="7"/><circle class="pulse d3" cx="70" cy="130" r="6"/><circle class="pulse d4" cx="180" cy="124" r="8"/></g></svg><figcaption>System motif</figcaption></figure>
+            <figure class="g-tile g-flow tilt" data-tilt><div class="flow"><span class="flow-node">Documents</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Python API</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">PostgreSQL</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Neo4j graph</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Assistant</span></div><figcaption>Data flow</figcaption></figure>
+            <figure class="g-tile g-impact tilt" data-tilt><ul><li>Answers a real SIH problem statement</li><li>Connects documents through a graph</li><li>Team build, delivered collaboratively</li></ul><figcaption>Highlights</figcaption></figure>
+          </div>
+          <div class="case-foot">
+            <div class="case-future reveal"><h4>Future Scope</h4><ul><li>Natural-language questions over the document graph</li><li>Automatic tagging and classification on upload</li><li>Version history for every document</li></ul></div>
+            <div class="case-links">
+              <a class="btn btn-ghost magnetic" href="https://github.com/KrutikaYewale" target="_blank" rel="noopener" data-ripple><span>GitHub</span><i aria-hidden="true">↗</i></a>
+              <a class="btn btn-solid magnetic" href="#contact" data-ripple data-transition><span>Request a demo</span><i aria-hidden="true">→</i></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="case" id="kitchen" aria-labelledby="kitchen-title">
+        <div class="case-rail">
+          <span class="case-no" aria-hidden="true">04</span>
+          <span class="case-kind">IoT · Embedded Systems</span>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <h3 id="kitchen-title" class="case-title split-lines">Smart Kitchen Fire &amp; Gas Safety</h3>
+            <p class="case-tag">Monitoring System</p>
+          </header>
+          <div class="case-grid">
+            <section class="case-block case-overview reveal"><h4>Overview</h4><p>A monitoring system designed to prevent domestic mishaps by watching for kitchen fires and gas leaks, the quiet dangers inside ordinary homes.</p></section>
+            <section class="case-block reveal"><h4>The Problem</h4><p>Kitchen fires and gas leaks cause accidents that are often preventable, but only if someone notices in time. Most homes have no continuous watch.</p></section>
+            <section class="case-block reveal"><h4>The Solution</h4><p>A sensor-driven circuit designed and simulated in TinkerCAD and programmed through the Arduino IDE to detect danger and raise an alert early.</p></section>
+            <section class="case-block case-stack reveal"><h4>Tech Stack</h4><ul class="chips"><li>Arduino IDE</li><li>TinkerCAD</li><li>Sensors</li><li>Embedded C/C++</li></ul></section>
+          </div>
+          <div class="gallery reveal" aria-label="Smart Kitchen Fire &amp; Gas Safety gallery">
+            <figure class="g-tile g-motif tilt" data-tilt><svg viewBox="0 0 240 160" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="trace" d="M20 40H90V80H150V40H220"/><path class="trace d1" d="M20 120H70V90M70 120H170V100H220"/><path class="trace d2" d="M120 20V60M120 100V140"/></g><g fill="currentColor"><rect x="96" y="62" width="48" height="36" rx="6" opacity=".25"/><circle class="pulse" cx="20" cy="40" r="5"/><circle class="pulse d2" cx="220" cy="40" r="5"/><circle class="pulse d3" cx="220" cy="100" r="5"/></g></svg><figcaption>System motif</figcaption></figure>
+            <figure class="g-tile g-flow tilt" data-tilt><div class="flow"><span class="flow-node">Gas / flame sensor</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Arduino</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Threshold logic</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Alarm</span></div><figcaption>Data flow</figcaption></figure>
+            <figure class="g-tile g-impact tilt" data-tilt><ul><li>Targets domestic kitchen accidents</li><li>Simulated and programmed end to end</li><li>Built for the betterment of everyday smart living</li></ul><figcaption>Highlights</figcaption></figure>
+          </div>
+          <div class="case-foot">
+            <div class="case-future reveal"><h4>Future Scope</h4><ul><li>Wireless alerts to a phone</li><li>Automatic gas shut-off</li><li>Data logging to spot risky patterns</li></ul></div>
+            <div class="case-links">
+              <a class="btn btn-ghost magnetic" href="https://github.com/KrutikaYewale" target="_blank" rel="noopener" data-ripple><span>GitHub</span><i aria-hidden="true">↗</i></a>
+              <a class="btn btn-solid magnetic" href="#contact" data-ripple data-transition><span>Request a demo</span><i aria-hidden="true">→</i></a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="case" id="industrial" aria-labelledby="industrial-title">
+        <div class="case-rail">
+          <span class="case-no" aria-hidden="true">05</span>
+          <span class="case-kind">IoT · Team Project</span>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <h3 id="industrial-title" class="case-title split-lines">Smart Industrial Safety</h3>
+            <p class="case-tag">And Monitoring System</p>
+          </header>
+          <div class="case-grid">
+            <section class="case-block case-overview reveal"><h4>Overview</h4><p>A safety and monitoring system aimed at preventing accidents in industrial settings, both during work and outside of it.</p></section>
+            <section class="case-block reveal"><h4>The Problem</h4><p>Industrial sites carry constant risk. Accidents happen when hazards go unnoticed, and manual supervision cannot be everywhere at once.</p></section>
+            <section class="case-block reveal"><h4>The Solution</h4><p>A monitoring circuit built with TinkerCAD and the Arduino IDE that senses hazardous conditions and responds, developed together with a team.</p></section>
+            <section class="case-block case-stack reveal"><h4>Tech Stack</h4><ul class="chips"><li>Arduino IDE</li><li>TinkerCAD</li><li>Sensors</li><li>Embedded C/C++</li></ul></section>
+          </div>
+          <div class="gallery reveal" aria-label="Smart Industrial Safety gallery">
+            <figure class="g-tile g-motif tilt" data-tilt><svg viewBox="0 0 240 160" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="trace" d="M20 40H90V80H150V40H220"/><path class="trace d1" d="M20 120H70V90M70 120H170V100H220"/><path class="trace d2" d="M120 20V60M120 100V140"/></g><g fill="currentColor"><rect x="96" y="62" width="48" height="36" rx="6" opacity=".25"/><circle class="pulse" cx="20" cy="40" r="5"/><circle class="pulse d2" cx="220" cy="40" r="5"/><circle class="pulse d3" cx="220" cy="100" r="5"/></g></svg><figcaption>System motif</figcaption></figure>
+            <figure class="g-tile g-flow tilt" data-tilt><div class="flow"><span class="flow-node">Hazard sensors</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Arduino</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Safety logic</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Alert</span></div><figcaption>Data flow</figcaption></figure>
+            <figure class="g-tile g-impact tilt" data-tilt><ul><li>Focus on accident prevention</li><li>Collaborative team delivery</li><li>Applied embedded and circuit-simulation skills</li></ul><figcaption>Highlights</figcaption></figure>
+          </div>
+          <div class="case-foot">
+            <div class="case-future reveal"><h4>Future Scope</h4><ul><li>Zone-wise monitoring across a floor</li><li>Central dashboard for supervisors</li><li>Predictive maintenance signals</li></ul></div>
+            <div class="case-links">
+              <a class="btn btn-ghost magnetic" href="https://github.com/KrutikaYewale" target="_blank" rel="noopener" data-ripple><span>GitHub</span><i aria-hidden="true">↗</i></a>
+              <a class="btn btn-solid magnetic" href="#contact" data-ripple data-transition><span>Request a demo</span><i aria-hidden="true">→</i></a>
+            </div>
+          </div>
+        </div>
+      </article>
+  </div>
+</section>
+
+<!-- 7. Experience -->
+<section class="section experience" id="experience" aria-labelledby="expTitle">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">05</span> Experience</p>
+    <h2 id="expTitle" class="h2 split-words">Three roles at Traillax.</h2>
+    <div class="exp-stack" id="expStack">
+      <article class="exp-card">
+        <div class="exp-top"><span class="exp-dur">3 months</span><span class="exp-co">Traillax</span></div>
+        <h3>Web Development Intern</h3>
+        <p>Worked on web development with HTML, CSS, JavaScript and the MERN stack, collaborating with the team to build and improve web application features.</p>
+        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>MERN</li></ul>
+      </article>
+      <article class="exp-card">
+        <div class="exp-top"><span class="exp-dur">1.5 months</span><span class="exp-co">Traillax</span></div>
+        <h3>DSA Training &amp; Internship</h3>
+        <p>Sharpened programming, problem-solving and algorithmic thinking through structured training and practice.</p>
+        <ul class="chips"><li>Data Structures</li><li>Algorithms</li><li>Problem-solving</li></ul>
+      </article>
+      <article class="exp-card">
+        <div class="exp-top"><span class="exp-dur">3 months</span><span class="exp-co">Traillax</span></div>
+        <h3>Jr. Designer Intern</h3>
+        <p>Worked with the team on UI/UX designs, social media creatives, presentations and branding materials.</p>
+        <ul class="chips"><li>UI/UX</li><li>Branding</li><li>Social creatives</li><li>Presentations</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Achievements -->
+<section class="section achievements" id="achievements" aria-labelledby="achTitle">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">06</span> Achievements</p>
+    <h2 id="achTitle" class="h2 split-words">Show up. Build fast. Repeat.</h2>
+    <div class="ach-hero tilt reveal" data-tilt>
+      <span class="ach-rank">5<sup>th</sup></span>
+      <div>
+        <h3>The Sandbox Hackathon</h3>
+        <p>5th position at G.H. Raisoni College of Engineering and Technology.</p>
+      </div>
+    </div>
+    <div class="ach-cols">
+      <div class="ach-col reveal">
+        <h3>Participant</h3>
+        <ul>
+          <li><b>Sankalp Bharat</b> hackathon, St. Vincent Pallotti College of Engineering and Technology</li>
+          <li><b>Ideathon</b>, Suryodaya College of Engineering and Technology</li>
+          <li><b>Inter-College Ideathon</b>, Priyadarshini College of Engineering and Technology</li>
+        </ul>
+      </div>
+      <div class="ach-col reveal">
+        <h3>Volunteer</h3>
+        <ul>
+          <li><b>Central India Hackathon</b>, Suryodaya College of Engineering and Technology</li>
+          <li><b>Build-X</b>, Suryodaya College of Engineering and Technology</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Certifications -->
+<section class="section certs" id="certifications" aria-labelledby="certTitle">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">07</span> Certifications</p>
+    <h2 id="certTitle" class="h2 split-words">Always learning.</h2>
+    <div class="cert-row">
+      <article class="cert tilt" data-tilt><span class="cert-ico" aria-hidden="true">✦</span><h3>Generative AI (GenAI) Bootcamp Workshop</h3><p>Traillx</p></article>
+      <article class="cert tilt" data-tilt><span class="cert-ico" aria-hidden="true">◆</span><h3>Java Full Stack Development</h3><p>EduSkills</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Education -->
+<section class="section education" id="education" aria-labelledby="eduTitle">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">08</span> Education</p>
+    <h2 id="eduTitle" class="h2 split-words">The academic track.</h2>
+    <div class="edu-grid">
+      <article class="edu-main reveal">
+        <span class="edu-yr">2025 — 2029</span>
+        <h3>B.Tech, Computer Engineering</h3>
+        <p>Suryodaya College of Engineering and Technology</p>
+        <div class="gpa">
+          <div class="gpa-row"><span>Semester 1</span><div class="bar"><i style="--w:93.2%"></i></div><b>9.32</b></div>
+          <div class="gpa-row"><span>Semester 2</span><div class="bar"><i style="--w:93.5%"></i></div><b>9.35</b></div>
+          <div class="gpa-row cg"><span>CGPA</span><div class="bar"><i style="--w:93.5%"></i></div><b>9.35</b></div>
+        </div>
+      </article>
+      <article class="edu-side reveal"><span class="edu-yr">2024 — 2025</span><h3>HSC (12th)</h3><p>Sarvashree Junior College</p><b class="edu-score">68.7%</b></article>
+      <article class="edu-side reveal"><span class="edu-yr">2022 — 2023</span><h3>SSC (10th)</h3><p>East Point School</p><b class="edu-score">86%</b></article>
+    </div>
+  </div>
+</section>
+
+<!-- 11. GitHub dashboard -->
+<section class="section github" id="github" aria-labelledby="ghTitle">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">09</span> GitHub</p>
+    <h2 id="ghTitle" class="h2 split-words">Live from my GitHub.</h2>
+    <div class="gh-dash glass" id="ghDash" aria-live="polite">
+      <div class="gh-head">
+        <img id="ghAvatar" class="gh-av" src="assets/favicon.png" width="72" height="72" alt="" loading="lazy">
+        <div><h3 id="ghName">KrutikaYewale</h3><p id="ghBio" class="muted">Fetching live profile…</p></div>
+        <a class="btn btn-solid btn-sm magnetic" href="https://github.com/KrutikaYewale" target="_blank" rel="noopener" data-ripple><span>Open profile</span><i aria-hidden="true">↗</i></a>
+      </div>
+      <ul class="gh-stats">
+        <li><b id="ghRepos" class="gh-num">–</b><span>Public repos</span></li>
+        <li><b id="ghFollowers" class="gh-num">–</b><span>Followers</span></li>
+        <li><b id="ghFollowing" class="gh-num">–</b><span>Following</span></li>
+        <li><b id="ghStars" class="gh-num">–</b><span>Stars earned</span></li>
+      </ul>
+      <div class="gh-cols">
+        <div><h4>Languages</h4><div class="lang-bar" id="langBar"></div><ul class="lang-legend" id="langLegend"></ul></div>
+        <div><h4>Recent repositories</h4><ul class="repo-list" id="repoList"><li class="muted">Loading…</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. AI assistant widget -->
+<div class="assistant" id="assistant">
+  <button class="assistant-fab magnetic" id="assistantFab" aria-expanded="false" aria-controls="assistantPanel" aria-label="Ask about Krutika"><span aria-hidden="true">✦</span></button>
+  <section class="assistant-panel glass" id="assistantPanel" aria-label="Ask about Krutika" hidden>
+    <header><div><b>Ask about Krutika</b><small>Answers come from her resume</small></div><button id="assistantClose" aria-label="Close assistant">×</button></header>
+    <div class="chat" id="chat" role="log" aria-live="polite"></div>
+    <div class="suggest" id="suggest"></div>
+    <form class="chat-form" id="chatForm"><label class="sr-only" for="chatInput">Your question</label><input id="chatInput" autocomplete="off" placeholder="Ask about skills, projects, internships…"><button type="submit" aria-label="Send">→</button></form>
+  </section>
+</div>
+
+<!-- 13. Contact -->
+<section class="section contact" id="contact" aria-labelledby="contactTitle">
+  <div class="wrap">
+    <p class="eyebrow"><span class="num">10</span> Contact</p>
+    <h2 id="contactTitle" class="contact-title"><span class="split-words">Let’s build something that matters.</span></h2>
+    <div class="contact-grid">
+      <div class="contact-links">
+        <a class="c-link magnetic" href="mailto:krutikakishoryewale@gmail.com"><small>Email</small><span>krutikakishoryewale@gmail.com</span></a>
+        <a class="c-link magnetic" href="tel:+918446299531"><small>Phone</small><span>+91 84462 99531</span></a>
+        <a class="c-link magnetic" href="https://www.linkedin.com/in/krutika-yewale-130abb400" target="_blank" rel="noopener"><small>LinkedIn</small><span>krutika-yewale</span></a>
+        <a class="c-link magnetic" href="https://github.com/KrutikaYewale" target="_blank" rel="noopener"><small>GitHub</small><span>KrutikaYewale</span></a>
+        <p class="muted">Based in Nagpur, Maharashtra · English, Hindi, Marathi</p>
+      </div>
+      <form class="contact-form glass" id="contactForm" novalidate>
+        <div class="field"><input id="cName" name="name" required placeholder=" " autocomplete="name"><label for="cName">Your name</label></div>
+        <div class="field"><input id="cMail" name="email" type="email" required placeholder=" " autocomplete="email"><label for="cMail">Your email</label></div>
+        <div class="field"><textarea id="cMsg" name="message" rows="4" required placeholder=" "></textarea><label for="cMsg">Your message</label></div>
+        <button class="btn btn-solid magnetic" type="submit" data-ripple><span>Send message</span><i aria-hidden="true">→</i></button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 14. Footer -->
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div class="foot-big" aria-hidden="true">KRUTIKA</div>
+    <div class="foot-row">
+      <p>© <span id="year">2026</span> Krutika Kishor Yewale. Designed and hand-coded in HTML, CSS and JavaScript.</p>
+      <button class="to-top magnetic" id="toTop" data-transition>Back to top ↑</button>
+    </div>
+  </div>
+</footer>
+
+<noscript><style>.loader{display:none}body.is-loading{overflow:auto}.reveal,.split-words,.split-lines{opacity:1!important;transform:none!important}</style></noscript>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
