@@ -708,7 +708,7 @@
      2) Paste it into WEB3FORMS_KEY below.
      Until a key is set, the form falls back to opening the visitor's email app.
      ====================================================== */
-  const WEB3FORMS_KEY = '';
+  const WEB3FORMS_KEY = '9238fe9d-11dd-4697-a139-d23e6342c384';
   const CONTACT_EMAIL = 'krutikakishoryewale@gmail.com';
 
   function initForm() {
